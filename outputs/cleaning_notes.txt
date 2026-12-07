@@ -1,0 +1,10 @@
+PROJECT 01 - DATA CLEANING NOTES
+Original shape: (891, 15)
+Cleaned shape: (891, 15)
+Exact duplicate rows found: 107
+
+Age: filled with median age for the same pclass and sex, then overall median as fallback.
+Deck: removed because it is mostly empty in the Titanic dataset.
+Embarked: filled with the mode (most common value).
+Duplicates: counted, not automatically dropped.
+Types: sex and embarked are categorical; survived and pclass remain numeric.
